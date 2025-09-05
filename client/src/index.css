@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Outfit:wght@100..900&family=Tagesschrift&display=swap");
+
+@import "tailwindcss";
+
+* {
+  font-family: "Outfit", sans-serif;
+}
+
+@theme {
+  --color-primary: #4fbf8b;
+  --color-primary-dull: #44ae7c;
+}
+
+
+#logo{
+  height: 50px;
+  width : 250px;
+  background-color: none;
+  border-radius: 10px 30px;
+  margin-right: 100px;
+}
+.no-scrollbar::-webkit-scrollbar{
+  display: none;
+}
